@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Komunitas Balap Mobil Jepang Midnight Club</title>
+    <style>
+        body { 
+            font-family: Arial, sans-serif; 
+            margin: 0; 
+            padding: 0; 
+            background-color: #f4f4f4; 
+        }
+        header { 
+            background-color: #333; 
+            color: white; 
+            text-align: center; 
+            padding: 20px; 
+        }
+        nav { 
+            background-color: #555; 
+            padding: 10px; 
+            text-align: center; 
+        }
+        nav a { 
+            color: white; 
+            margin: 0 15px; 
+            text-decoration: none; 
+        }
+        .content { 
+            padding: 20px; 
+            max-width: 800px; 
+            margin: 0 auto; 
+        }
+        footer { 
+            background-color: #333; 
+            color: white; 
+            text-align: center; 
+            padding: 10px; 
+            position: fixed; bottom: 0; 
+            width: 100%; 
+        }
+        #time { 
+            font-weight: bold; 
+        }
+    </style>
+</head>
+<body>
+    <!-- Banner -->
+    <header>
+        <h1>Tentang Komunitas Balap Mobil Jepang Midnight Club</h1>
+        <p id="time">Waktu: Loading...</p>
+    </header>
+
+    <!-- Navigasi/Menu -->
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <!-- Content -->
+    <div class="content">
+        <h2>Pembahasan Komunitas Balap Mobil Jepang</h2>
+        <p>Komunitas Balap Mobil Jepang Midnight Club adalah kelompok penggemar balap mobil yang terinspirasi dari game Midnight Club. Mereka fokus pada balapan jalanan, drift, dan event underground. Wilayah balapan utama:</p>
+        <ul>
+            <li><strong>Tokyo</strong>: Balapan malam di Shibuya dan Akihabara, dengan mobil seperti Nissan Skyline dan Toyota Supra.</li>
+            <li><strong>Osaka</strong>: Sirkuit Kansai untuk balapan resmi, sering diadakan event drift.</li>
+            <li><strong>Nagoya</strong>: Wilayah industri dengan komunitas besar untuk modifikasi mobil.</li>
+            <li><strong>Internasional</strong>: Event di Asia seperti Singapura dan Thailand, di mana komunitas Jepang berkolaborasi.</li>
+        </ul>
+        <img src="sirkuit.jpg" alt="Mobil Balap Jepang di Osaka" width="100%"> <!-- Gambar dari Unsplash -->
+        <p>Gambar: Mobil balap di sirkuit Osaka, wilayah populer untuk balapan komunitas ini.</p>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; Muhd Khalid, NIM: 251011700941, Kelas: 01SIFP003</p>
+    </footer>
+
+    <!-- Javascript untuk waktu -->
+    <script>
+        function updateTime() {
+            const now = new Date();
+            document.getElementById('time').innerText = 'Waktu: ' + now.toLocaleString();
+        }
+        setInterval(updateTime, 1000);
+        updateTime();
+    </script>
+</body>
+</html>

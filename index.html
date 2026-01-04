@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Komunitas Balap Mobil Jepang Midnight Club</title>
+    <style>
+        body {
+         font-family: Arial, sans-serif; 
+         margin: 0; 
+         padding: 0; 
+         background-color: #f4f4f4;
+        }
+        header { 
+            background-color: #333; 
+            color: white; 
+            text-align: center; 
+            padding: 20px; 
+        }
+        nav { 
+            background-color: #555; 
+            padding: 10px; 
+            text-align: center; 
+        }
+        nav a { color: white; 
+            margin: 0 15px; 
+            text-decoration: none;
+         }
+        .content { 
+            padding: 20px; 
+            max-width: 800px; 
+            margin: 0 auto; 
+        }
+        footer { 
+            background-color: #333; 
+            color: white; 
+            text-align: center; 
+            padding: 10px; 
+            position: fixed; 
+            bottom: 0; 
+            width: 100%; 
+        }
+        #time { 
+            font-weight: bold; 
+        }
+    </style>
+</head>
+<body>
+    <!-- Banner -->
+    <header>
+        <h1>The Mid Night Club: Pembalap Jalanan Paling Terkenal Di Jepang</h1>
+        <p id="time">Waktu: Loading...</p> <!-- JS untuk waktu -->
+    </header>
+
+    <!-- Navigasi/Menu -->
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <!-- Content -->
+    <div class="content">
+        <h2>
+            Mid Night Club: Legenda <br>
+            Jalanan Jepang Yang Terlupakan
+        </h2>
+        <p>
+            Pada tahun 1985 sebuah kelompok balap Underground lahir di Tokyo <i>Mid Night Club</i>,
+            Untuk masuk ke kelompok ini bukan lah hal yang mudah,bukan hanya soal skil,mobil yang di kendarai
+            juga harus mampu melaju lebih dari kecepatan 260Km/j dan juga kamu harus menaati peraturan selama 1 tahun penuh
+            untuk menjadi anggota resmi club tersebut.
+        </p>
+
+        <p>
+            Mereka bukan hanya sekedar pencari adrenalin dengan balapan secara ugal-ugalan dijalan,<i>Mid Night Club</i> punya kode etik yang sangat ketat diantara nya:
+            <ol>
+                <li>Tidak membahayakan orang publik,</li>
+                <li>Harus bisa menjaga kerahasiaan internal club,</li>
+                <li>Harus bisa disiplin selama bergabung di club,</li>
+                <li>Menjaga dan melindungi identitas sesama angota,</li>
+                <li>Memodifikasi mobil hingga benar-benar aman bila berkendara di kecepatan tinggi.</li>
+            </ol>
+        </p>
+        <img src="midnightcar.webp" alt="mobil yang sering di gunakan untuk balapan mid night club" width="100%">
+         <p>
+            Gambar:<i>komunitas Mid Night Club</i>.
+        </p>
+        <p>    
+            Mereka dikenal karena kegiatan balap liar di jalanan Tokyo, terutama di area Wangan (Tokyo Bay).
+            Beroperasi dari tahun 1985 hingga 1999, Mid Night Club adalah salah satu klub balap jalanan paling terkenal dan sangat dihormati yang 
+            pernah ada di jalan raya Wangan antara Tokyo dan Yokohama.
+        </p>
+        <p>
+            Selama hampir 15 tahun mereka menguasai Wangan Expressway, melaju dengan kecepatan lebih dari 290Km/Jam
+            dengan mobil modifikasi mereka sendiri. Mobil yang biasa mereka gunakan adalah Nissan GT-R,Toyota Supra,Porshe 911 dan masih banyak yang lain.
+            Ciri khas kelompok ini adalah mobil di cat berwarna gelap masing-masing mobil diberi stiker <b>mid night club.</b>
+        </p>
+
+        <img src="stikermidnight.webp" alt="Balap Mobil Jepang di Tokyo" width="100%">
+        <p>
+            Gambar:<i> Mobil populer yang sering di modifikasi untuk komunitas ini.</i>
+        </p>
+        <p>
+             Kelopok ini juga merahasiakan kapan mereka akan balapan pada orang umum,biasanya balapan diatur lewat iklsn koran dengan kode rahasia yang mustahil di mengerti oleh orang umum
+        </p>
+        <p>
+             Kelopok ini juga merahasiakan kapan mereka akan balapan pada orang umum,biasanya balapan diatur lewat iklsn koran dengan kode rahasia yang mustahil di mengerti oleh orang umum,
+             karena bagi mereka apabila ada para penonton dari luar yang datang ke lokasi balapan 
+             dapat meningkatkan potensi kecelakaan karena ramainya penonton yang ingin melihat aksi mereka.
+        </p>
+        <p>
+            Namun pada tahun 1999, Saat sebuah balapan sedang berlangsung sekelompok pengendara motor
+            tak sengaja masuk ke dalam jalur balapan yang sedang berlangsung, kecelakaan pun tak terhindarkan malam itu seketika berubah menjadi tragedi,
+            2 orang meninggal dan 6 lainnya terluka.
+        </p>
+        <p>
+            Sejak malam itu, Mid Night Club menghilang, tidak ada pengumuman,tidak ada penutupan resmi,dan mereka hanya meninggalkan cerita 
+            bagi masyarakat Jepang.
+        </p>
+        <img src="meetmidnight.jpg" alt="meetup" width="100%">   
+        <p>
+            Gambar:<i>Meet Up Mid Night Club</i>
+        </p>
+        <p>l</p>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; Muhd Khalid, NIM: 251011700941, Kelas: 01SIFP003</p>
+    </footer>
+
+    <!-- Javascript untuk waktu -->
+    <script>
+        function updateTime() {
+            const now = new Date();
+            document.getElementById('time').innerText = 'Waktu: ' + now.toLocaleString();
+        }
+        setInterval(updateTime, 1000);
+        updateTime();
+    </script>
+</body>
+</html>

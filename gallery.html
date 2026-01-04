@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - Komunitas Balap Mobil Jepang Midnight Club</title>
+    <style>
+        body { 
+            font-family: Arial, sans-serif; 
+            margin: 0; 
+            padding: 0; 
+            background-color: #f4f4f4; 
+        }
+        header { 
+            background-color: #333; 
+            color: white; 
+            text-align: center; 
+            padding: 20px; 
+        }
+        nav {
+            background-color: #555; 
+            padding: 10px; 
+            text-align: center; 
+        }
+        nav a { 
+            color: white; 
+            margin: 0 15px; 
+            text-decoration: none; 
+        }
+        .content { 
+            padding: 20px; 
+            max-width: 800px; 
+            margin: 0 auto; 
+        }
+        .gallery { 
+            display: flex; 
+            flex-wrap: wrap; 
+            gap: 10px; 
+        }
+        .gallery img { 
+            width: 30%; 
+            height: auto; }
+        footer { 
+            background-color: #333; 
+            color: white; 
+            text-align: center; 
+            padding: 10px; 
+            position: fixed; 
+            bottom: 0; 
+            width: 100%; 
+        }
+        #time { 
+            font-weight: bold; 
+        }
+    </style>
+</head>
+<body>
+    <!-- Banner -->
+    <header>
+        <h1>Gallery Balap Mobil Jepang Midnight Club</h1>
+        <p id="time">Waktu: Loading...</p>
+    </header>
+
+    <!-- Navigasi/Menu -->
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <!-- Content -->
+    <div class="content">
+        <h2>Galeri Gambar Balapan</h2>
+        <div class="gallery">
+            <div>
+                <img src="midnightcar.webp" alt="Balapan di Tokyo">
+                <p>Balapan malam di Tokyo: Komunitas Midnight Club sering berkumpul di jalanan Shibuya untuk balapan underground.</p>
+            </div>
+            <div>
+                <img src="stikermidnight.webp" alt="Mobil">
+                <p>Mobil modifikasi Mid Night Club: Mobil dengan modifikasi khas nya dan juga stiker Mid Night Club</p>
+            </div>
+            <div>
+                <img src="meetmidnight.jpg" alt="meet up">
+                <p>Meet Up: Perkumpulan anggota sebelum balapan dimulai</p>
+                <p>l</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; Muhd Khalid, NIM: 251011700941, Kelas: 01SIFP003</p>
+    </footer>
+
+    <!-- Javascript untuk waktu -->
+    <script>
+        function updateTime() {
+            const now = new Date();
+            document.getElementById('time').innerText = 'Waktu: ' + now.toLocaleString();
+        }
+        setInterval(updateTime, 1000);
+        updateTime();
+    </script>
+</body>
+</html>
